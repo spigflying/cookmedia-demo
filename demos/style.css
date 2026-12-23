@@ -83,6 +83,9 @@ p, h1, h2, h3, dl, dd { margin: 0; }
 
 .header-contact:hover { background: #fff1e7; }
 
+.header-actions { display: flex; align-items: center; gap: 16px; }
+.demo-link { color: var(--red); font-size: .79rem; font-weight: 600; white-space: nowrap; }
+
 .landing {
   border-bottom: 1px solid var(--line);
   padding: clamp(38px, 6.55vw, 94px) 0 clamp(55px, 8.2vw, 111px);
@@ -251,6 +254,12 @@ address { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 25px; color
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); width: min(100%, 475px); gap: 23px 18px; }
   .card__label { margin-top: 11px; }
   .section { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 520px) {
+  .header-actions { flex-direction: column-reverse; align-items: flex-end; gap: 3px; }
+  .header-contact { min-height: 34px; padding-inline: 11px; gap: 7px; }
+  .demo-link { font-size: .72rem; }
 }
 
 @media (max-width: 420px) {
