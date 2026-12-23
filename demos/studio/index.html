@@ -11,7 +11,9 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="../reveal.css">
+  <link rel="stylesheet" href="../ad-services.css">
   <script src="../reveal.js" defer></script>
+  <script src="../ad-services.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳至主要內容</a>
@@ -66,28 +68,59 @@
         </div>
       </section>
 
-      <section class="wrap services" id="services" aria-labelledby="services-title">
-        <div class="section-intro" data-reveal>
-          <p class="eyebrow" lang="en">Our Services</p>
-          <h2 id="services-title">品牌成長需要的服務</h2>
+      <section class="wrap ad-services ad-services--studio" id="services" aria-labelledby="services-title">
+        <div class="ad-services__intro">
+          <div data-reveal>
+            <p class="ad-services__eyebrow">數位廣告服務</p>
+            <h2 id="services-title">先找對受眾，<br><span>再放大成效。</span></h2>
+            <p class="ad-services__lead">從品牌定位到投放後的數據優化，我們依你的目標規劃素材、媒體與預算，把每次曝光接到下一個行動。</p>
+            <a class="ad-services__cta" href="#contact">聊聊投放需求 <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-        <div class="service-grid" data-reveal-group>
-          <article class="service">
-            <p class="service__category" lang="en">Digital Marketing</p>
-            <h3>網路行銷</h3>
-            <p>從媒體採購與數位廣告投放出發，依需求搭配新聞稿、KOL、口碑行銷與影音製作。</p>
-          </article>
-          <article class="service">
-            <p class="service__category" lang="en">Brand Development</p>
-            <h3>品牌孵化</h3>
-            <p>整理品牌定位與形象，把社群經營和線上線下活動串成一致的品牌體驗。</p>
-          </article>
-          <article class="service">
-            <p class="service__category" lang="en">Website Design</p>
-            <h3>網站建置</h3>
-            <p>從網站架構與標誌設計開始，依需求規劃品牌官網、購物網站與活動頁面。</p>
-          </article>
-        </div>
+        <ul class="ad-services__list" role="list" data-reveal-group>
+          <li class="ad-service">
+            <div>
+              <h3>受眾與策略規劃</h3>
+              <p class="ad-service__context">品牌定位 · 媒體預算</p>
+            </div>
+            <p class="ad-service__detail">先釐清你想接觸誰、希望對方採取什麼行動。再依品牌階段與預算，決定要優先擴大觸及、取得詢問，還是帶動訂單。</p>
+          </li>
+          <li class="ad-service">
+            <div>
+              <h3>搜尋與購物廣告</h3>
+              <p class="ad-service__context">Google · Yahoo</p>
+            </div>
+            <p class="ad-service__detail">用關鍵字接住正在找商品或服務的人，讓廣告訊息對應到能回答需求的頁面。電商品牌也能透過 Google 購物廣告，把商品帶到搜尋結果裡。</p>
+          </li>
+          <li class="ad-service">
+            <div>
+              <h3>社群廣告與影音</h3>
+              <p class="ad-service__context">Meta · LINE · YouTube</p>
+            </div>
+            <p class="ad-service__detail">依動態消息、限時動態與影音版位製作圖文或短影音。也可搭配 KOL、口碑行銷與社群內容，用不同素材測試哪種說法更能引起回應。</p>
+          </li>
+          <li class="ad-service">
+            <div>
+              <h3>原生與數位戶外廣告</h3>
+              <p class="ad-service__context">Taboola · pDOOH</p>
+            </div>
+            <p class="ad-service__detail">用原生圖文廣告把讀者帶到品牌內容，或在商圈、通勤等場景搭配數位戶外版位。若有新品或活動，也能結合新聞稿與媒體曝光。</p>
+          </li>
+          <li class="ad-service">
+            <div>
+              <h3>網站與轉換追蹤</h3>
+              <p class="ad-service__context">品牌官網 · 購物網站 · 活動頁</p>
+            </div>
+              <p class="ad-service__detail">讓訪客點進來就能找到商品、表單或聯絡方式。依需求規劃網站架構與品牌視覺，並設定表單送出、購買等轉換事件。</p>
+          </li>
+          <li class="ad-service">
+            <div>
+              <h3>數據分析與投放優化</h3>
+              <p class="ad-service__context">轉換成本 · 廣告投資報酬率</p>
+            </div>
+            <p class="ad-service__detail">把成效拆到渠道、受眾與素材，找出流量在哪一步流失。用有效詢問、訂單或轉換成本判斷哪些組合值得加碼，哪些需要換素材或調整預算。</p>
+          </li>
+        </ul>
       </section>
     </div>
 
