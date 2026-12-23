@@ -1,0 +1,15 @@
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-pending:not(:focus-within) {
+    opacity: 0;
+    translate: 0 20px;
+  }
+
+  .reveal-entered:not(:focus-within) {
+    transition: opacity 600ms ease-out, translate 620ms cubic-bezier(.2, .65, .28, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  [data-reveal-group] > :nth-child(4n + 2) { --reveal-delay: 75ms; }
+  [data-reveal-group] > :nth-child(4n + 3) { --reveal-delay: 150ms; }
+  [data-reveal-group] > :nth-child(4n + 4) { --reveal-delay: 225ms; }
+}

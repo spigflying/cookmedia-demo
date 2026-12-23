@@ -10,6 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../reveal.css">
+  <script src="../reveal.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳至主要內容</a>
@@ -32,7 +34,7 @@
 
   <main id="main">
     <section class="hero">
-      <div class="wrap hero__grid">
+      <div class="wrap hero__grid" data-reveal-group>
         <div class="hero__copy">
           <p class="eyebrow" lang="en">Digital Advertising &amp; Media</p>
           <h1>讓品牌被看見，<br>也讓<span>成效</span>看得見。</h1>
@@ -53,10 +55,10 @@
 
     <div class="sunlight">
       <section class="wrap about" id="about" aria-labelledby="about-title">
-        <figure class="about__picture">
+        <figure class="about__picture" data-reveal>
           <img src="assets/media-work.webp" alt="工作桌上正在規劃的廣告版位、手機素材與色票" width="900" height="600" loading="lazy">
         </figure>
-        <div class="about__copy">
+        <div class="about__copy" data-reveal>
           <p class="eyebrow" lang="en">About Cookmedia</p>
           <h2 id="about-title">先聽懂你的目標，<br>再規劃每一步。</h2>
           <p>庫客以貓頭鷹為品牌象徵，同時觀察市場變化與消費者行為。我們把這些洞察帶進策略、創意和媒體配置，依品牌階段規劃行銷方案。</p>
@@ -65,11 +67,11 @@
       </section>
 
       <section class="wrap services" id="services" aria-labelledby="services-title">
-        <div class="section-intro">
+        <div class="section-intro" data-reveal>
           <p class="eyebrow" lang="en">Our Services</p>
           <h2 id="services-title">品牌成長需要的服務</h2>
         </div>
-        <div class="service-grid">
+        <div class="service-grid" data-reveal-group>
           <article class="service">
             <p class="service__category" lang="en">Digital Marketing</p>
             <h3>網路行銷</h3>
@@ -91,12 +93,12 @@
 
     <section class="media" id="media" aria-labelledby="media-title">
       <div class="wrap media__grid">
-        <div class="media__intro">
+        <div class="media__intro" data-reveal>
           <p class="eyebrow" lang="en">Media Channels</p>
           <h2 id="media-title">在對的地方，<br>和受眾相遇。</h2>
           <p>依照目標與預算挑選媒體，從搜尋、社群、原生內容到影音，安排適合的曝光方式。</p>
         </div>
-        <dl class="channel-grid">
+        <dl class="channel-grid" data-reveal-group>
           <div><dt>Google</dt><dd>搜尋、多媒體與購物廣告</dd></div>
           <div><dt>Meta</dt><dd>社群廣告、受眾投遞與口碑行銷</dd></div>
           <div><dt>YouTube</dt><dd>影音廣告與影音行銷</dd></div>
@@ -109,11 +111,11 @@
 
     <section class="results" id="results" aria-labelledby="results-title">
       <div class="wrap results__inner">
-        <div>
+        <div data-reveal>
           <p class="eyebrow" lang="en">Performance</p>
           <h2 id="results-title">庫客的投放成果</h2>
         </div>
-        <dl class="metric-grid">
+        <dl class="metric-grid" data-reveal-group>
           <div><dt>廣告花費</dt><dd>4<span> 億+</span></dd></div>
           <div><dt>客戶數</dt><dd>88<span>+</span></dd></div>
           <div><dt>導流次數</dt><dd>1<span> 億次+</span></dd></div>
@@ -125,14 +127,14 @@
 
   <footer class="footer" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <div class="footer__contact">
+      <div class="footer__contact" data-reveal>
         <div>
           <p class="eyebrow" lang="en">Get in Touch</p>
           <h2 id="contact-title">下一檔，想達成什麼？</h2>
         </div>
         <a class="button" href="mailto:angela@cookmedia.com.tw">寄信洽詢 <span aria-hidden="true">↗</span></a>
       </div>
-      <address class="address">
+      <address class="address" data-reveal>
         <a href="mailto:angela@cookmedia.com.tw">angela@cookmedia.com.tw</a>
         <a href="tel:+886277529852">02-7752-9852</a>
         <span>台北市內湖區民權東路六段160號4樓之3</span>
