@@ -100,6 +100,12 @@
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  /* 預留右移空間，內容動起來時，整列的滑鼠感應範圍維持固定。 */
+  .ad-service { padding-inline-end: 16px; }
+
+  .ad-service > * { transition: translate 300ms cubic-bezier(.2, .7, .3, 1); }
+  .ad-service:hover > * { translate: 10px 0; }
+
   .ad-service::before {
     content: "";
     position: absolute;
@@ -113,6 +119,25 @@
   }
 
   .ad-service:hover::before { opacity: 1; }
+
+  .ad-service::after {
+    content: "";
+    position: absolute;
+    inset: 13px auto 13px 0;
+    width: 2px;
+    border-radius: 2px;
+    background: var(--services-accent);
+    opacity: 0;
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 320ms cubic-bezier(.2, .7, .3, 1), opacity 180ms ease-out;
+    pointer-events: none;
+  }
+
+  .ad-service:hover::after {
+    opacity: 1;
+    transform: scaleY(1);
+  }
 }
 
 @media (max-width: 1030px) {
