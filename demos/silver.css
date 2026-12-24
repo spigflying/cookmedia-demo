@@ -1,0 +1,119 @@
+.silver {
+  --paper: #fff;
+  --surface: #fff;
+  --ink: #151619;
+  --muted: #53565d;
+  --line: #d9dce1;
+  --red: #df0015;
+}
+
+.silver .site-header { background: white; border-color: var(--line); }
+.silver .header-contact {
+  color: white;
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.silver :is(.button, .header-contact):hover { background: #b60012; }
+.silver .landing {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 0%, white 15%, #f7f8fa 50%, #d9dce2);
+}
+
+/* 以交疊的弧線呼應字標下方的曲線，讓光帶從卡片後方掠過。 */
+.silver .landing::before, .silver .landing::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 34% -18% auto;
+  height: 46%;
+  border-radius: 50%;
+  transform: rotate(-10deg);
+  background: linear-gradient(165deg, transparent 35%, #fff 50%, #c6cad3 68%, #fff 79%);
+  box-shadow: 0 4px 0 #fff9, 0 8px 0 #b4bac455, 0 14px 0 #fff9;
+}
+
+.silver .landing::after {
+  transform: rotate(10deg);
+  background: linear-gradient(12deg, #fff8 10%, #b5bbc588 24%, #fff9 39%, transparent 65%);
+}
+
+.silver .hero em {
+  position: relative;
+  display: inline-block;
+}
+
+.silver .hero em::after {
+  content: "";
+  position: absolute;
+  inset: 96% 5% auto 0;
+  height: .18em;
+  border-top: .06em solid var(--red);
+  border-radius: 50%;
+  transform: rotate(-2deg);
+  transform-origin: left;
+}
+
+.silver .hero__lead { margin-top: 20px; }
+.silver .card { --card-bg: #e6e8eb; --card-ink: var(--ink); }
+.silver .card__frame {
+  box-shadow: 0 16px 32px -16px #22293955, 0 2px 5px #272e3822;
+}
+
+.silver .card__frame img { filter: grayscale(1) contrast(1.12); }
+.silver .card__label { border-color: #15161938; }
+.silver .card__arrow, .silver .card:is(:hover, :focus-visible) .card__label { color: var(--red); }
+.silver .card:is(:hover, :focus-visible) .card__frame {
+  box-shadow: 0 28px 36px -18px #22293966, 0 3px 8px #272e3822;
+}
+
+.silver .ad-services {
+  --services-bg: #f3f4f6;
+  --services-tint: white;
+  --services-text: var(--ink);
+  --services-muted: var(--muted);
+  --services-accent: var(--red);
+  --services-line: var(--line);
+  --services-glow: #e0001514;
+}
+
+.silver .media-card { --media-ink: var(--ink); --media-bg: #ebedf0; }
+.silver .media-card__panel { box-shadow: 0 10px 22px -18px #22293955; }
+.silver .media-card:hover .media-card__panel {
+  border-color: #bfc2c9;
+  box-shadow: 0 18px 32px -18px #22293966;
+}
+.silver .media-card__panel::after { background: var(--red); }
+.silver .site-footer { background: linear-gradient(155deg, white, #e5e7eb); }
+.silver .footer-bottom { border-color: var(--line); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .silver .landing::before { animation: silver-wave 7s ease-in-out infinite alternate; }
+  .silver .landing::after { animation: silver-wave 9s ease-in-out infinite alternate-reverse; }
+  .silver .hero em::after { animation: silver-line .85s .55s ease-out both; }
+  .silver .card__frame { transition: transform .45s ease, box-shadow .45s ease; }
+  .silver .card__frame img { transition: transform .65s ease; }
+  .silver .card:is(:hover, :focus-visible) .card__frame { transform: translateY(-10px) scale(1.025); }
+  .silver .card:is(:hover, :focus-visible) img { transform: scale(1.09); }
+
+  .silver .card__frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, transparent 35%, #ffffffa6 50%, transparent 65%);
+    transform: translateX(-120%);
+    pointer-events: none;
+  }
+  .silver .reveal-entered .card__frame::after { animation: silver-shine 1.1s calc(500ms + var(--reveal-delay, 0ms)) ease-out; }
+  .silver .card:is(:hover, :focus-visible) .card__frame::after { animation: silver-hover .9s ease-out; }
+}
+
+@keyframes silver-wave {
+  from { translate: 0 -6%; }
+  to { translate: 0 8%; }
+}
+@keyframes silver-line { from { scale: 0 1; } }
+@keyframes silver-shine { to { transform: translateX(120%); } }
+@keyframes silver-hover { to { transform: translateX(120%); } }

@@ -9,7 +9,16 @@
     transition-delay: var(--reveal-delay, 0ms);
   }
 
-  [data-reveal-group] > :nth-child(4n + 2) { --reveal-delay: 75ms; }
-  [data-reveal-group] > :nth-child(4n + 3) { --reveal-delay: 150ms; }
-  [data-reveal-group] > :nth-child(4n + 4) { --reveal-delay: 225ms; }
+  :is(.gallery, .media-gallery, .channel-grid, .metric-grid, .metrics) > .reveal-pending:not(:focus-within) {
+    translate: 0 36px;
+  }
+
+  :is(.gallery, .media-gallery, .channel-grid, .metric-grid, .metrics) > .reveal-entered:not(:focus-within) {
+    transition-duration: 1s;
+    transition-delay: calc(150ms + var(--reveal-delay, 0ms));
+  }
+
+  [data-reveal-group] > :nth-child(4n + 2) { --reveal-delay: 140ms; }
+  [data-reveal-group] > :nth-child(4n + 3) { --reveal-delay: 280ms; }
+  [data-reveal-group] > :nth-child(4n + 4) { --reveal-delay: 420ms; }
 }

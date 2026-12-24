@@ -14,18 +14,24 @@
   <link rel="stylesheet" href="ad-services.css">
   <script src="reveal.js" defer></script>
   <script src="ad-services.js" defer></script>
+  <link rel="stylesheet" href="versions.css">
+  <script src="versions.js" data-version="cards" defer></script>
+  <link rel="stylesheet" href="silver.css">
+  <script>
+    if (new URLSearchParams(location.search).get("theme") === "silver") {
+      document.documentElement.classList.add("silver");
+      document.title = "庫客行銷 Cookmedia｜銀白灰版";
+    }
+  </script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">跳至主要內容</a>
   <header class="site-header">
     <div class="wrap site-header__inner">
       <a class="brand" href="#top" aria-label="庫客行銷首頁">
-        <img src="assets/cookmedia-logo.webp" alt="Cookmedia Ltd. 庫客行銷" width="1086" height="362">
+        <img src="assets/cookmedia-logo.svg" alt="Cookmedia Ltd. 庫客行銷" width="648" height="167">
       </a>
-      <div class="header-actions">
-        <a class="demo-link" href="studio/">看暖陽企業版 <span aria-hidden="true">↗</span></a>
-        <a class="header-contact" href="#contact">聯絡我們 <span aria-hidden="true">↗</span></a>
-      </div>
+      <a class="header-contact" href="#contact">聯絡我們 <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
